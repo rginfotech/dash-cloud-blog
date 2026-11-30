@@ -37,7 +37,7 @@
       if (tag === 'A' && c.getAttribute('href') && !/^#/.test(c.getAttribute('href'))) {
         var kids = [];
         inline(c, m, kids);
-        if (kids.length) out.push({ type: 'link', url: c.getAttribute('href'), data: { url: c.getAttribute('href') }, children: kids });
+        if (kids.length) out.push({ type: 'link', data: { url: c.getAttribute('href') }, children: kids });
         return;
       }
       inline(c, m, out);
@@ -176,14 +176,41 @@
     return convert(doc.body);
   }
 
+  // Copying from another Slate-based editor puts a Slate fragment on the clipboard in a
+  // different (older) format. Decap crashes on it, so such fragments are ignored and the
+  // plain HTML is converted instead. Fragments copied inside this editor are left alone.
+  var NODE_TYPES = /^(paragraph|heading-(one|two|three|four|five|six)|bulleted-list|numbered-list|list-item|quote|link|image|table|table-row|table-cell|thematic-break|break|shortcode|code-block)$/;
+  var TEXT_KEYS = /^(text|bold|italic|code|delete)$/;
+  function validNodes(nodes) {
+    return Array.isArray(nodes) && nodes.every(function (n) {
+      if (!n || typeof n !== 'object') return false;
+      if (n.text !== undefined) return typeof n.text === 'string' && Object.keys(n).every(function (k) { return TEXT_KEYS.test(k); });
+      return NODE_TYPES.test(n.type || '') && !('object' in n) && validNodes(n.children);
+    });
+  }
+  function foreignFragment(dt, html) {
+    var raw = dt.getData('application/x-slate-fragment');
+    if (!raw) { var m = /data-slate-fragment="([^"]+)"/.exec(html || ''); raw = m && m[1]; }
+    if (!raw) return false;
+    try { return !validNodes(JSON.parse(decodeURIComponent(atob(raw)))); } catch (err) { return true; }
+  }
+
   document.addEventListener('beforeinput', function (e) {
     if (e.inputType !== 'insertFromPaste' || !e.dataTransfer) return;
     var target = e.target && e.target.closest && e.target.closest('[data-slate-editor="true"]');
     if (!target) return;
     var dt = e.dataTransfer;
-    if (dt.getData('application/x-slate-fragment')) return; // copied inside the editor
     var html = dt.getData('text/html');
-    if (!html || !hasStructure(html)) return;
+    var hasFragment = dt.getData('application/x-slate-fragment') || /data-slate-fragment=/.test(html || '');
+    if (hasFragment && !foreignFragment(dt, html)) return; // copied inside this editor
+    if (!html || !hasStructure(html)) {
+      if (hasFragment) { // unusable foreign fragment and no HTML: fall back to plain text
+        e.preventDefault(); e.stopImmediatePropagation();
+        var t = new DataTransfer(); t.setData('text/plain', dt.getData('text/plain'));
+        target.dispatchEvent(new InputEvent('beforeinput', { inputType: 'insertFromPaste', dataTransfer: t, bubbles: true, cancelable: true }));
+      }
+      return;
+    }
     var nodes;
     try { nodes = htmlToSlate(html); } catch (err) { return; }
     if (!nodes.length) return;
