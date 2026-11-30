@@ -63,7 +63,7 @@ There are a number of eCommerce solutions on the market today, which makes selec
 
 ### **1. Dash eCom**
 
-Best for businesses looking for a managed, white-label eCommerce solution
+Best for businesses looking for a managed, [white-label eCommerce platform](https://dashcloud.in/dash-ecom/)
 
 [Dash eCom](https://dashcloud.in/dash-ecom/) is a white-label eCommerce platform which caters to organizations which are looking forward to creating their own brand of online shops without developing their websites from scratch. It offers customer websites, mobile apps, administration panels, and tools for managing daily operations in the store.This makes it an option for businesses seeking a low-cost eCommerce solution with managed store tools.
 
@@ -348,7 +348,7 @@ Select one out of the following four options: Starter for ₹1,500 per month, St
 
 Selecting the appropriate eCommerce platform is very important to establish an online business efficiently without going over budget. Choosing the most suitable one is dependent on the size of the business, budget, technical needs, and growth plans. While Shopify and Wix make management of your store easier, WooCommerce and PrestaShop are more flexible.
 
-For Indian firms requiring managed services, branded mobile applications, and business management functionality right out of the box, there’s always Dash eCom from DashCloud to consider as well. Comparison of pricing, functionality, transaction fees, and scalability for various [Low-Cost eCommerce Solutions](https://dashcloud.in/dash-ecom/) will enable you to make an informed choice. In the end, just pick something that suits your requirements and leaves room for growth.
+For Indian firms requiring managed services, branded mobile applications, and business management functionality right out of the box, there’s always Dash eCom from DashCloud to consider as well. Comparison of pricing, functionality, transaction fees, and scalability for various Low-Cost eCommerce Solutions will enable you to make an informed choice. In the end, just pick something that suits your requirements and leaves room for growth.
 
 **Frequently Asked Questions**
 
