@@ -348,7 +348,7 @@ Select one out of the following four options: Starter for ₹1,500 per month, St
 
 Selecting the appropriate eCommerce platform is very important to establish an online business efficiently without going over budget. Choosing the most suitable one is dependent on the size of the business, budget, technical needs, and growth plans. While Shopify and Wix make management of your store easier, WooCommerce and PrestaShop are more flexible.
 
-For Indian firms requiring managed services, branded mobile applications, and business management functionality right out of the box, there’s always Dash eCom from DashCloud to consider as well. Comparison of pricing, functionality, transaction fees, and scalability for various Low-Cost eCommerce Platformswill enable you to make an informed choice. In the end, just pick something that suits your requirements and leaves room for growth.
+For Indian firms requiring managed services, branded mobile applications, and business management functionality right out of the box, there’s always Dash eCom from DashCloud to consider as well. Comparison of pricing, functionality, transaction fees, and scalability for various [Low-Cost eCommerce Solutions](https://dashcloud.in/dash-ecom/) will enable you to make an informed choice. In the end, just pick something that suits your requirements and leaves room for growth.
 
 **Frequently Asked Questions**
 
