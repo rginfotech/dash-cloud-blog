@@ -235,7 +235,23 @@
     var out = new DataTransfer();
     out.setData('application/x-slate-fragment', btoa(encodeURIComponent(JSON.stringify(nodes))));
     out.setData('text/plain', plain(nodes));
-    target.dispatchEvent(new InputEvent('beforeinput', { inputType: 'insertFromPaste', dataTransfer: out, bubbles: true, cancelable: true }));
+    var go = function () { target.dispatchEvent(new InputEvent('beforeinput', { inputType: 'insertFromPaste', dataTransfer: out, bubbles: true, cancelable: true })); };
+
+    // Blocks pasted while the cursor is inside a table, list or quote would be nested inside it,
+    // which breaks the editor. Move the cursor to the paragraph after that block first.
+    var sel = window.getSelection();
+    var top = sel && sel.anchorNode;
+    while (top && top.parentNode !== target) top = top.parentNode;
+    if (top && top.nodeType === 1 && /^(TABLE|UL|OL|BLOCKQUOTE)$/.test(top.tagName) && nodes.some(function (n) { return n.type !== 'paragraph' || n.children.length > 1; })) {
+      var next = top.nextElementSibling;
+      while (next && !/^(P|H[1-6])$/.test(next.tagName)) next = next.nextElementSibling;
+      var tn = next && document.createTreeWalker(next, NodeFilter.SHOW_TEXT).nextNode();
+      if (!tn) { alert('Click in an empty paragraph below the table or list, then paste again.'); return; }
+      sel.setBaseAndExtent(tn, 0, tn, 0);
+      setTimeout(go, 120);
+      return;
+    }
+    go();
   }, true);
 
   window.__htmlToSlate = htmlToSlate; // handy for debugging
