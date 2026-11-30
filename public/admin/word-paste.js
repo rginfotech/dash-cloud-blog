@@ -45,8 +45,24 @@
     return out;
   }
 
+  // Markdown cannot bold/italicise text that starts or ends with a space ("** word**" is not bold),
+  // so spaces at the edges of marked text are moved out of the mark.
+  function unmarkEdgeSpaces(children) {
+    var res = [];
+    children.forEach(function (n) {
+      var marked = n.text !== undefined && (n.bold || n.italic || n.code || n.delete);
+      var m = marked && /^(\s*)([\s\S]*?)(\s*)$/.exec(n.text);
+      if (!m || (!m[1] && !m[3])) { res.push(n); return; }
+      if (m[1]) res.push({ text: m[1] });
+      if (m[2]) res.push(n.text === m[2] ? n : Object.assign({}, n, { text: m[2] }));
+      if (m[3]) res.push({ text: m[3] });
+    });
+    return res;
+  }
+
   function tidy(children) {
     // trim leading/trailing spaces, merge neighbours, never return empty
+    children = unmarkEdgeSpaces(children);
     var out = [];
     children.forEach(function (n) {
       var last = out[out.length - 1];
