@@ -326,7 +326,7 @@ Choosing an affordable platform entails more than just price comparison. Not mak
 
 ## **Why Choose DashCloud's Dash eCom for Your Online Store?**
 
-Dash eCom provides you with white label eCommerce platform with a branded website, mobile apps, and tools for managing your store. The four subscription plans offered by Dash eCom will allow the companies to pick features based on their needs and budgets. It can also suit businesses exploring [Online store app development ](https://dashcloud.in/dash-ecom/)[](https://dashcloud.in/dash-ecom/)alongside a branded storefront.
+Dash eCom provides you with white label eCommerce platform with a branded website, mobile apps, and tools for managing your store. The four subscription plans offered by Dash eCom will allow the companies to pick features based on their needs and budgets. It can also suit businesses exploring [Online store app development](https://dashcloud.in/dash-ecom/)  [](https://dashcloud.in/dash-ecom/)[](https://dashcloud.in/dash-ecom/)alongside a branded storefront.
 
 ### **Launch Your Branded Store Without Building from Scratch**
 
