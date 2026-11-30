@@ -65,7 +65,7 @@ There are a number of eCommerce solutions on the market today, which makes selec
 
 Best for businesses looking for a managed, white-label eCommerce solution
 
-**[Dash eCom](https://dashcloud.in/dash-ecom/)** is a white-label eCommerce platform which caters to organizations which are looking forward to creating their own brand of online shops without developing their websites from scratch. It offers customer websites, mobile apps, administration panels, and tools for managing daily operations in the store.This makes it an option for businesses seeking a low-cost eCommerce solution with managed store tools.
+[Dash eCom](https://dashcloud.in/dash-ecom/) is a white-label eCommerce platform which caters to organizations which are looking forward to creating their own brand of online shops without developing their websites from scratch. It offers customer websites, mobile apps, administration panels, and tools for managing daily operations in the store.This makes it an option for businesses seeking a low-cost eCommerce solution with managed store tools.
 
 This platform works for B2B, B2C, and D2C business models, offering features such as inventory management, payment gateway integration, GST billing, shipment management, and customer group pricing. Also, companies have the choice of choosing from various subscription options depending upon their product catalog and order volume.
 
@@ -326,7 +326,7 @@ Choosing an affordable platform entails more than just price comparison. Not mak
 
 ## **Why Choose DashCloud's Dash eCom for Your Online Store?**
 
-Dash eCom provides you with white label eCommerce platform with a branded website, mobile apps, and tools for managing your store. The four subscription plans offered by Dash eCom will allow the companies to pick features based on their needs and budgets. It can also suit businesses exploring  **[online store app development ](https://dashcloud.in/dash-ecom/)**alongside a branded storefront.
+Dash eCom provides you with white label eCommerce platform with a branded website, mobile apps, and tools for managing your store. The four subscription plans offered by Dash eCom will allow the companies to pick features based on their needs and budgets. It can also suit businesses exploring [online store app development](https://dashcloud.in/dash-ecom/)alongside a branded storefront.
 
 ### **Launch Your Branded Store Without Building from Scratch**
 
