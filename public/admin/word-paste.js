@@ -230,6 +230,9 @@
     var nodes;
     try { nodes = htmlToSlate(html); } catch (err) { return; }
     if (!nodes.length) return;
+    // Tables, lists and quotes at the very end would leave no line below them to click into.
+    var last = nodes[nodes.length - 1];
+    if (/^(table|bulleted-list|numbered-list|quote)$/.test(last.type)) nodes.push({ type: 'paragraph', children: [{ text: '' }] });
     e.preventDefault();
     e.stopImmediatePropagation();
     var out = new DataTransfer();
@@ -237,19 +240,33 @@
     out.setData('text/plain', plain(nodes));
     var go = function () { target.dispatchEvent(new InputEvent('beforeinput', { inputType: 'insertFromPaste', dataTransfer: out, bubbles: true, cancelable: true })); };
 
-    // Blocks pasted while the cursor is inside a table, list or quote would be nested inside it,
-    // which breaks the editor. Move the cursor to the paragraph after that block first.
+    // Blocks pasted while the cursor is inside a table, list or quote would be nested inside it, and a
+    // table, list or heading pasted into a paragraph that already has text gets its first cell or item
+    // merged into that text. Both break the editor. So the paste always lands in a fresh empty paragraph:
+    // after the container, or after the current paragraph.
     var sel = window.getSelection();
     var top = sel && sel.anchorNode;
     while (top && top.parentNode !== target) top = top.parentNode;
-    if (top && top.nodeType === 1 && /^(TABLE|UL|OL|BLOCKQUOTE)$/.test(top.tagName) && nodes.some(function (n) { return n.type !== 'paragraph' || n.children.length > 1; })) {
-      var next = top.nextElementSibling;
-      while (next && !/^(P|H[1-6])$/.test(next.tagName)) next = next.nextElementSibling;
-      var tn = next && document.createTreeWalker(next, NodeFilter.SHOW_TEXT).nextNode();
-      if (!tn) { alert('Click in an empty paragraph below the table or list, then paste again.'); return; }
-      sel.setBaseAndExtent(tn, 0, tn, 0);
-      setTimeout(go, 120);
-      return;
+    var needsOwnBlock = nodes[0].type !== 'paragraph';
+    var inContainer = top && top.nodeType === 1 && /^(TABLE|UL|OL|BLOCKQUOTE)$/.test(top.tagName);
+    if (top && top.nodeType === 1 && (inContainer || needsOwnBlock)) {
+      var block = top;
+      if (inContainer) {
+        block = top.nextElementSibling;
+        while (block && !/^(P|H[1-6])$/.test(block.tagName)) block = block.nextElementSibling;
+        if (!block) { alert('Click in an empty paragraph below the table or list, then paste again.'); return; }
+      }
+      var empty = !block.textContent.replace(/[\ufeff\u200b]/g, '').trim();
+      var walker = document.createTreeWalker(block, NodeFilter.SHOW_TEXT), tn = null, n;
+      while ((n = walker.nextNode())) tn = n;
+      if (tn && (inContainer || !empty)) {
+        sel.setBaseAndExtent(tn, tn.length, tn, tn.length);
+        setTimeout(function () {
+          if (!empty) target.dispatchEvent(new InputEvent('beforeinput', { inputType: 'insertParagraph', bubbles: true, cancelable: true }));
+          setTimeout(go, 120);
+        }, 120);
+        return;
+      }
     }
     go();
   }, true);
