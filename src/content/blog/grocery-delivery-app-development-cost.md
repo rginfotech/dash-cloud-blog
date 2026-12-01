@@ -359,7 +359,7 @@ While creating budgets for your grocery app, you will most likely spend much tim
 **1. App Store Developer Accounts**
 
 * Google Play Developer Account → One-time $25 (~₹2,000).
-* **[Apple App Store](https://apps.apple.com/in/app/apple-store/id375380948)** Developer Account → $99/year (~₹8,000).
+* Apple App Store [](https://apps.apple.com/in/app/apple-store/id375380948)Developer Account → $99/year (~₹8,000).
 
 **2. Legal & Compliance Costs**
 
