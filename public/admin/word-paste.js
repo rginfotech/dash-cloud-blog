@@ -271,5 +271,21 @@
     go();
   }, true);
 
+  // Browser extensions (Grammarly, translators) rewrite the editor's text in the page and make the
+  // editor lose track of its content ("Cannot find a descendant at path"). Ask them to stay out.
+  function shield(root) {
+    (root.querySelectorAll ? root.querySelectorAll('[contenteditable="true"],[data-slate-editor="true"]') : []).forEach(function (el) {
+      if (el.getAttribute('data-gramm') === 'false') return;
+      el.setAttribute('data-gramm', 'false');
+      el.setAttribute('data-gramm_editor', 'false');
+      el.setAttribute('data-enable-grammarly', 'false');
+      el.setAttribute('translate', 'no');
+      el.classList.add('notranslate');
+    });
+  }
+  new MutationObserver(function (list) {
+    list.forEach(function (m) { m.addedNodes.forEach(function (n) { if (n.nodeType === 1) { shield(n); if (n.matches && n.matches('[contenteditable="true"]')) shield(n.parentNode); } }); });
+  }).observe(document.documentElement, { childList: true, subtree: true });
+
   window.__htmlToSlate = htmlToSlate; // handy for debugging
 })();
