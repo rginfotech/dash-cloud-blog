@@ -404,7 +404,7 @@ Here are some important factors to consider while choosing **low-cost grocery de
 3. **Compare Pricing and Development Timelines:** Get several detailed quotes from companies and compare prices for development, deliverables, time frame of completion, and any third-party integration fees.
 4. **Understand Post-Launch Support and Maintenance:** See what kind of maintenance support is provided by the company in terms of fixing bugs, providing security updates, and so on.
 
-Prior to arriving at a conclusive decision, consult the development team on your grocery business model, its necessary features, development timeline, and budget. In case you have plans of building your online grocery business, then do get in touch with the [Dash eCom](https://dashcloud.in/dash-ecom/contact)to discuss your needs.
+Prior to arriving at a conclusive decision, consult the development team on your grocery business model, its necessary features, development timeline, and budget. In case you have plans of building your online grocery business, then do get in touch with the [Dash eCom](https://dashcloud.in/dash-ecom/contact) to discuss your needs.
 
 ## **Conclusion**
 
