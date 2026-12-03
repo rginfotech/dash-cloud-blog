@@ -46,6 +46,7 @@
               { label: 'Cover image', name: 'cover', widget: 'image', required: false, hint: 'Landscape photo, about 1600 px wide. Leave empty to use generated artwork.' },
               { label: 'Cover image alt text', name: 'coverAlt', widget: 'string', required: false, hint: 'Describe the photo for accessibility and SEO.' },
               { label: 'Author', name: 'author', widget: 'string', default: 'DashCloud Team' },
+              { label: 'Hide from search engines (noindex)', name: 'noindex', widget: 'boolean', default: false, hint: 'Turn on for posts written with AI. Adds a noindex tag and leaves the post out of the sitemap. Readers can still open it.' },
               { label: 'Featured (big hero post)', name: 'featured', widget: 'boolean', default: false, hint: 'Only one post should be featured at a time.' },
               { label: 'Draft (hide from site)', name: 'draft', widget: 'boolean', default: false },
               { label: 'Body', name: 'body', widget: 'markdown', hint: 'Use Heading 2 for sections. They become the contents list. Pasting from Word or Google Docs keeps headings, lists, bold, italic and links.' },

@@ -9,6 +9,7 @@ date: 2026-11-04
 vertical: ai-automation
 keywords: ["what is an ai agent", "ai agent for business", "ai agent explained", "ai automation basics", "ai agent vs chatbot"]
 tags: ["AI Basics", "Getting Started", "AI Automation"]
+noindex: true
 ---
 
 You may have heard that AI agents will transform business. Strip away the hype and the idea is simple: an AI agent is software that can understand a request, decide what to do and take action on your behalf, within limits you set.

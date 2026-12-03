@@ -8,6 +8,7 @@ date: 2026-10-09
 vertical: b2b-smes
 keywords: ["sales follow-up sequence", "follow up with leads", "b2b follow-up cadence", "lead follow-up messages", "automated follow-up"]
 tags: ["Follow-Up", "Sales Process", "B2B"]
+noindex: true
 ---
 
 Many leads do not reply to the first message. That does not mean no. It usually means the message arrived at a busy moment. A short, structured follow-up sequence recovers many of these conversations.

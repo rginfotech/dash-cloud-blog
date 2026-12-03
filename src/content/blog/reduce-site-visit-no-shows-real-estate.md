@@ -8,6 +8,7 @@ date: 2026-10-21
 vertical: real-estate
 keywords: ["reduce site visit no-shows", "real estate appointment reminders", "viewing reminders", "ai appointment confirmation", "property viewing no show"]
 tags: ["Site Visits", "Reminders", "Real Estate"]
+noindex: true
 ---
 
 An agent drives to a property, and nobody shows up. It costs time, fuel and momentum. Most no-shows are not rejections. People forget, plans change, or they are unsure about the location.

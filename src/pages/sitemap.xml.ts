@@ -11,7 +11,7 @@ const url = (path: string, lastmod?: Date, image?: string) =>
 // Tag pages are left out on purpose: they duplicate the category pages.
 // Rebuilt on every publish, so new posts and categories appear automatically.
 export const GET = async () => {
-  const posts = await getPosts();
+  const posts = (await getPosts()).filter((p) => !p.data.noindex); // noindex posts stay out of the sitemap
   const latest = (list: typeof posts) => list.reduce<Date | undefined>((m, p) => { const d = p.data.updated ?? p.data.date; return !m || d > m ? d : m; }, undefined);
   const entries: string[] = [url('', latest(posts))];
 

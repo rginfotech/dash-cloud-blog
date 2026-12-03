@@ -8,6 +8,7 @@ date: 2026-10-30
 vertical: real-estate
 keywords: ["virtual property tour", "virtual tour follow up", "remote property viewing", "real estate video tour leads", "book property viewing"]
 tags: ["Virtual Tours", "Follow-Up", "Real Estate"]
+noindex: true
 ---
 
 Virtual and video tours let buyers explore a property from anywhere, which is especially useful for overseas buyers and busy professionals. The tour itself is only half the job. What you do in the next hour decides whether it leads anywhere.

@@ -8,6 +8,7 @@ date: 2026-10-11
 vertical: ai-automation
 keywords: ["ai agent pilot", "ai pilot plan", "prove ai roi", "30 day ai pilot", "ai automation pilot project"]
 tags: ["AI Pilot", "ROI", "Automation"]
+noindex: true
 ---
 
 Buying AI on promises is risky. A short, well-designed pilot lets you see real results with a small commitment, and gives everyone a fair basis for the decision.

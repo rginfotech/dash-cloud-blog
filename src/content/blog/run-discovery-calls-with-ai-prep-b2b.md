@@ -8,6 +8,7 @@ date: 2026-10-26
 vertical: b2b-smes
 keywords: ["discovery call preparation", "ai lead summary", "sales call prep automation", "b2b lead qualification", "sales team productivity"]
 tags: ["Sales", "Discovery Calls", "B2B"]
+noindex: true
 ---
 
 A discovery call is expensive. It uses a salesperson's time and the buyer's patience. When the first ten minutes are spent asking basic questions, both sides lose value.

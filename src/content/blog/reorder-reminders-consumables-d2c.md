@@ -9,6 +9,7 @@ date: 2026-11-11
 vertical: d2c-ecommerce
 keywords: ["reorder reminders", "replenishment messages", "repeat purchase ecommerce", "consumable products retention", "restock reminder automation"]
 tags: ["Retention", "Reorders", "D2C"]
+noindex: true
 ---
 
 Skincare, supplements, coffee, pet food and cleaning supplies all run out. The customer will buy again, the only question is whether they buy from you or from whoever they remember at that moment.

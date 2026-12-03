@@ -8,6 +8,7 @@ date: 2026-10-18
 vertical: b2b-smes
 keywords: ["automate quote requests", "b2b quote automation", "faster quotations", "rfq response automation", "sales quote process for sme"]
 tags: ["Quotes", "B2B", "Sales Automation"]
+noindex: true
 ---
 
 In many B2B businesses, the quote is the moment of truth. A buyer sends the same request to several suppliers, and the one who replies first with clear, accurate numbers often wins the conversation.

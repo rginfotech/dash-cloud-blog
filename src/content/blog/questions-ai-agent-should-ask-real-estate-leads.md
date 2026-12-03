@@ -8,6 +8,7 @@ date: 2026-10-15
 vertical: real-estate
 keywords: ["real estate lead qualification", "ai lead qualification questions", "qualify real estate leads", "real estate ai agent", "buyer qualification script"]
 tags: ["Lead Qualification", "AI Agent", "Real Estate"]
+noindex: true
 ---
 
 Most real estate teams qualify leads in the same way: a salesperson calls, asks a few questions, and decides by gut feeling. An AI agent can ask the same questions every time, at any hour, and hand your team a clean summary.

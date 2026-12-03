@@ -9,6 +9,7 @@ date: 2026-11-07
 vertical: ai-automation
 keywords: ["ai human handover", "escalate to human agent", "ai customer service handoff", "human in the loop", "ai agent escalation rules"]
 tags: ["Handover", "Customer Experience", "AI Automation"]
+noindex: true
 ---
 
 The quality of an AI agent is judged not only by what it answers, but by how well it knows when to stop. A smooth handover to a person is what turns a risky automation into a trusted one.

@@ -8,6 +8,7 @@ date: 2026-10-19
 vertical: ai-automation
 keywords: ["whatsapp business compliance", "whatsapp marketing rules", "whatsapp opt-in consent", "business messaging best practices", "whatsapp business api policy"]
 tags: ["WhatsApp", "Compliance", "Messaging"]
+noindex: true
 ---
 
 WhatsApp can be an excellent channel for customer conversations. It also has clear rules, and breaking them can get your number restricted. This article summarises the basics. It is general information, not legal advice. Check the current platform policy and the laws of each country where you operate.

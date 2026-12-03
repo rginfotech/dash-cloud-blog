@@ -9,6 +9,7 @@ date: 2026-10-22
 vertical: real-estate
 keywords: ["ai for property developers", "real estate launch enquiries", "property developer lead management", "new project launch leads", "handle high volume enquiries"]
 tags: ["Property Developers", "Lead Management", "AI Agent"]
+noindex: true
 ---
 
 A project launch is the busiest time for a property developer. Ads go live, portals refresh, and enquiries arrive faster than the sales team can answer them. The danger is not a lack of interest. It is that serious buyers wait behind curious browsers.

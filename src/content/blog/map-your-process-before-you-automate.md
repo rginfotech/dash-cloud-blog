@@ -9,6 +9,7 @@ date: 2026-11-06
 vertical: ai-automation
 keywords: ["process mapping", "workflow automation planning", "before automating", "business process improvement", "ai automation planning"]
 tags: ["Planning", "Process", "AI Automation"]
+noindex: true
 ---
 
 The most common reason automation disappoints is not the technology. It is that the process underneath was unclear, inconsistent or full of exceptions. Spending an hour on a whiteboard before you start can save weeks later.

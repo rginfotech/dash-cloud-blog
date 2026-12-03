@@ -19,6 +19,7 @@ const blog = defineCollection({
     author: z.string().default('DashCloud Team'),
     cover: z.string().optional(),
     coverAlt: z.string().default(''),
+    noindex: z.boolean().default(false),
     featured: z.boolean().default(false),
     draft: z.boolean().default(false),
   }),

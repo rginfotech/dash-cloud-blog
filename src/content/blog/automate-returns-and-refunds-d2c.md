@@ -9,6 +9,7 @@ date: 2026-10-23
 vertical: d2c-ecommerce
 keywords: ["automate returns", "ecommerce returns automation", "refund request handling", "return policy ai agent", "reduce return support tickets"]
 tags: ["Returns", "Customer Support", "D2C"]
+noindex: true
 ---
 
 For an online brand, a return request is not just a cost. It is the moment a customer decides whether they will buy from you again. A fast, fair and clear return experience often earns more loyalty than a perfect first delivery.

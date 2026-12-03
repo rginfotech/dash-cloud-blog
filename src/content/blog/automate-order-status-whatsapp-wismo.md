@@ -9,6 +9,7 @@ date: 2026-10-20
 vertical: d2c-ecommerce
 keywords: ["where is my order automation", "order tracking whatsapp", "reduce wismo tickets", "ecommerce order status updates", "d2c customer support automation"]
 tags: ["Order Tracking", "Customer Support", "D2C"]
+noindex: true
 ---
 
 For many online stores, the most common support question is also the simplest: "Where is my order?" Each one is easy to answer, and together they take hours of your team's time every week.

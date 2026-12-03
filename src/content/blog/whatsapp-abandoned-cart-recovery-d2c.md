@@ -9,6 +9,7 @@ date: 2026-10-14
 vertical: d2c-ecommerce
 keywords: ["whatsapp abandoned cart recovery", "abandoned cart messages", "d2c cart recovery", "ecommerce whatsapp automation", "recover abandoned carts"]
 tags: ["WhatsApp", "Abandoned Cart", "D2C"]
+noindex: true
 ---
 
 Most online shoppers who add items to a cart do not buy. Some were just comparing prices, but many simply got distracted. A well-timed, helpful message can bring a share of them back.

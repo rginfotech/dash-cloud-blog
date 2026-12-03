@@ -9,6 +9,7 @@ date: 2026-11-13
 vertical: b2b-smes
 keywords: ["contract renewal reminders", "b2b account management", "renewal follow up", "customer retention b2b", "account review process"]
 tags: ["Renewals", "Account Management", "B2B"]
+noindex: true
 ---
 
 Winning a new client takes weeks of effort. Keeping one often takes a single timely conversation. Yet many small businesses let renewals slip, or only discover a problem when the client has already decided to leave.

@@ -9,6 +9,7 @@ date: 2026-10-27
 vertical: b2b-smes
 keywords: ["event lead follow up", "trade show lead follow up", "webinar follow up", "b2b lead nurturing", "post event sales automation"]
 tags: ["Events", "Follow-Up", "B2B"]
+noindex: true
 ---
 
 You spend weeks and a good budget on an event, collect a pile of contacts, and then the follow-up takes two weeks because everyone is back to normal work. By then the buyer has met your competitors too.

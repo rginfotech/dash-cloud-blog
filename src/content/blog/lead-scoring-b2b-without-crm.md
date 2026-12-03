@@ -8,6 +8,7 @@ date: 2026-10-13
 vertical: b2b-smes
 keywords: ["b2b lead scoring", "lead prioritisation for small business", "lead scoring without crm", "prioritise b2b enquiries", "sme sales process"]
 tags: ["Lead Scoring", "B2B", "SMEs"]
+noindex: true
 ---
 
 Small B2B teams rarely lack enquiries. They lack time. If every lead gets the same slow response, the best ones wait behind the worst ones.

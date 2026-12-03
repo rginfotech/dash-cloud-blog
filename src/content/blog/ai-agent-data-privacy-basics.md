@@ -9,6 +9,7 @@ date: 2026-11-05
 vertical: ai-automation
 keywords: ["ai agent data privacy", "customer data protection", "ai privacy for business", "data handling ai", "ai security basics"]
 tags: ["Privacy", "Security", "AI Automation"]
+noindex: true
 ---
 
 An AI agent talks to your customers and sees their names, contact details and messages. That makes privacy part of the setup, not an afterthought. Good habits protect people and also build trust.

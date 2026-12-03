@@ -9,6 +9,7 @@ date: 2026-10-28
 vertical: b2b-smes
 keywords: ["sales pipeline management", "pipeline hygiene", "small business sales process", "deal tracking", "sales follow up reminders"]
 tags: ["Pipeline", "Sales Process", "B2B"]
+noindex: true
 ---
 
 A pipeline is only useful if it is true. Many small teams have deals that have not moved for months, missing next steps and forecasts based on hope. The result is surprises at the end of the quarter.

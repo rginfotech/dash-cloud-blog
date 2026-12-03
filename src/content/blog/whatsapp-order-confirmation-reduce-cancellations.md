@@ -9,6 +9,7 @@ date: 2026-10-05
 vertical: d2c-ecommerce
 keywords: ["whatsapp order confirmation", "reduce order cancellations", "reduce returns ecommerce", "d2c order confirmation", "ai order confirmation"]
 tags: ["WhatsApp", "Order Confirmation", "D2C"]
+noindex: true
 ---
 
 Shipping an order that was never going to be accepted is one of the most expensive mistakes in D2C. You pay for packaging, outbound freight and often the return trip as well.

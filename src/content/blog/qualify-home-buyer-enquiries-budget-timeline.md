@@ -9,6 +9,7 @@ date: 2026-10-29
 vertical: real-estate
 keywords: ["qualify home buyers", "real estate lead qualification", "buyer budget timeline", "property enquiry screening", "real estate lead sorting"]
 tags: ["Lead Qualification", "Buyers", "Real Estate"]
+noindex: true
 ---
 
 Property portals and ads bring a steady stream of enquiries. Some are ready to buy within weeks. Others are just curious. Treating them all the same wastes agent time and delays the people who matter.

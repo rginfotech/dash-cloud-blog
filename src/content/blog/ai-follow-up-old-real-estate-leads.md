@@ -10,6 +10,7 @@ vertical: real-estate
 keywords: ["ai lead follow-up real estate", "revive old real estate leads", "real estate lead nurturing", "ai voice agent real estate", "book site visits"]
 tags: ["Lead Follow-Up", "AI Voice Agent", "Real Estate"]
 featured: true
+noindex: true
 ---
 
 Every real estate team has the same hidden asset: a spreadsheet of past enquiries nobody has touched in months. Each one paid for with ad spend, portal fees or a salesperson's time, and then left to go cold.

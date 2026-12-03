@@ -8,6 +8,7 @@ date: 2026-10-17
 vertical: ai-automation
 keywords: ["ai readiness checklist", "is my business ready for ai", "ai agent implementation checklist", "before you buy ai", "ai adoption for small business"]
 tags: ["AI Readiness", "Checklist", "Strategy"]
+noindex: true
 ---
 
 AI agents work best when they are given a clear job, good information and sensible limits. This checklist helps you find out whether your business is ready, and where to start.

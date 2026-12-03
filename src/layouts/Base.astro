@@ -2,8 +2,8 @@
 import '../styles.css';
 import { MAIN } from '../lib';
 import { CATEGORIES } from '../categories';
-interface Props { title: string; description: string; type?: 'website' | 'article'; image?: string; jsonLd?: object[]; published?: Date; keywords?: string[]; seoTitle?: string; }
-const { title, description, type = 'website', image, jsonLd = [], published, keywords = [], seoTitle } = Astro.props;
+interface Props { title: string; description: string; type?: 'website' | 'article'; image?: string; jsonLd?: object[]; published?: Date; keywords?: string[]; seoTitle?: string; noindex?: boolean; }
+const { title, description, type = 'website', image, jsonLd = [], published, keywords = [], seoTitle, noindex = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const og = new URL(image ?? `${import.meta.env.BASE_URL}og-default.png`, Astro.site).href;
 const base = import.meta.env.BASE_URL;
@@ -27,6 +27,7 @@ const fullTitle = baseTitle.includes('DashCloud') || withBrand.length > 60 ? bas
     </>
   )}
   <title>{fullTitle}</title>
+  {noindex && <meta name="robots" content="noindex, follow" />}
   <meta name="description" content={description} />
   {keywords.length > 0 && <meta name="keywords" content={keywords.join(', ')} />}
   <link rel="canonical" href={canonical} />

@@ -9,6 +9,7 @@ date: 2026-11-14
 vertical: b2b-smes
 keywords: ["shared inbox management", "email triage automation", "route business emails", "b2b enquiry handling", "sales inbox organisation"]
 tags: ["Email", "Triage", "B2B"]
+noindex: true
 ---
 
 In many small businesses, one shared address such as "info@" receives everything: sales enquiries, supplier messages, invoices, support requests and spam. Important messages sit unread because nobody knows whose job it is.

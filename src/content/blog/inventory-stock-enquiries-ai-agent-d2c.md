@@ -8,6 +8,7 @@ date: 2026-10-24
 vertical: d2c-ecommerce
 keywords: ["stock availability questions", "back in stock notification", "ecommerce inventory ai", "product availability chatbot", "d2c customer questions automation"]
 tags: ["Inventory", "Product Questions", "D2C"]
+noindex: true
 ---
 
 "Is this available in medium?" "When will it be back in stock?" These questions arrive all day, and they come from people who are close to buying. A slow answer sends them to a competitor.

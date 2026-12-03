@@ -8,6 +8,7 @@ date: 2026-11-01
 vertical: real-estate
 keywords: ["after hours enquiries", "property enquiry response time", "24/7 lead response", "real estate answering", "weekend property leads"]
 tags: ["Response Time", "After Hours", "Real Estate"]
+noindex: true
 ---
 
 People browse properties when they are free, which is usually evenings and weekends. If your first reply comes on Monday morning, the buyer has probably contacted three other agents by then.

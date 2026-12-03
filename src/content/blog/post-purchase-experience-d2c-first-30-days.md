@@ -9,6 +9,7 @@ date: 2026-11-10
 vertical: d2c-ecommerce
 keywords: ["post purchase experience", "post purchase emails", "customer onboarding ecommerce", "repeat purchase d2c", "order follow up messages"]
 tags: ["Post-Purchase", "Retention", "D2C"]
+noindex: true
 ---
 
 Many online brands spend most of their effort getting the first order and very little on what happens afterwards. Yet the weeks after a purchase decide whether the customer returns, recommends you or asks for a refund.

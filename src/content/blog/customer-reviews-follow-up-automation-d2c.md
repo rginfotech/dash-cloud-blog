@@ -9,6 +9,7 @@ date: 2026-10-25
 vertical: d2c-ecommerce
 keywords: ["collect customer reviews", "review request automation", "ecommerce social proof", "post purchase follow up", "customer feedback automation"]
 tags: ["Reviews", "Follow-Up", "D2C"]
+noindex: true
 ---
 
 New customers trust other customers. A product page with honest, recent reviews usually converts better than one without. The problem is that happy customers rarely write a review unless someone asks.

@@ -9,6 +9,7 @@ date: 2026-11-08
 vertical: ai-automation
 keywords: ["measure ai agent performance", "ai agent kpis", "ai customer service metrics", "automation roi", "response time metrics"]
 tags: ["Metrics", "Reporting", "AI Automation"]
+noindex: true
 ---
 
 Launching an AI agent is the start, not the finish. Without measurement you cannot tell whether it is saving time, helping customers or quietly making mistakes. Five simple numbers cover most of what matters.
