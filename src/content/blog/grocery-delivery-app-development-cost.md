@@ -248,7 +248,7 @@ Designed specially for traditional grocery stores that want to establish an onli
 
 Businesses who wish to sell directly to their consumers can also consider using a [D2C eCommerce Platform](https://dashcloud.in/dash-ecom/d2c-ecommerce-platform) that enables them to handle all aspects of their online business operations from a single platform.
 
-**5. Quick-Commerce App Like Blinkit, Zepto and Instamart**[](https://instamart.in/?srsltid=AY6E963DFwahhDIgOybaw1FGUEcMPND5RxFYhX7lKTbGaFeFeObYhD0J)
+**5. Quick-Commerce App Like Blinkit, Zepto and Instamart**
 
 The quick commerce apps concentrate on providing fast delivery of grocery items and essentials within a limited time frame via dark stores and local fulfillment centers.
 
@@ -359,7 +359,7 @@ While creating budgets for your grocery app, you will most likely spend much tim
 **1. App Store Developer Accounts**
 
 * Google Play Developer Account → One-time $25 (~₹2,000).
-* Apple App Store [](https://apps.apple.com/in/app/apple-store/id375380948)Developer Account → $99/year (~₹8,000).
+* [Apple App Store](https://apps.apple.com/in/app/apple-store/id375380948) Developer Account → $99/year (~₹8,000).
 
 **2. Legal & Compliance Costs**
 

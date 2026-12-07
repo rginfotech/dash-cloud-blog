@@ -21,7 +21,7 @@ draft: false
 ---
 Low-Cost eCommerce Platforms can now be considered a viable choice for setting up an online store without spending lots of money on software development. Since the sphere of online retailing is only going to grow, making the right choice of platform becomes vital.
 
-According to the data presented by Statista, eCommerce revenue all around the world is expected to increase up to[](https://www.statista.com/outlook/emo/ecommerce/worldwide/?currency=USD%2F&) US$3.89 trillion in 2026 However, starting your online store is not about having a site only. Subscription costs, transaction fees, payments methods and other features necessary for running your shop need to be taken into consideration.
+According to the data presented by [Statista](https://www.statista.com/outlook/emo/ecommerce/worldwide/?currency=USD%2F&), eCommerce revenue all around the world is expected to increase up to US$3.89 trillion in 2026 However, starting your online store is not about having a site only. Subscription costs, transaction fees, payments methods and other features necessary for running your shop need to be taken into consideration.
 
 In this blog, we will examine seven **[Low-Cost eCommerce Platforms](https://dashcloud.in/dash-ecom/)** and compare their prices, features, pros and cons to help you choose the right one.
 
@@ -326,7 +326,7 @@ Choosing an affordable platform entails more than just price comparison. Not mak
 
 ## **Why Choose DashCloud's Dash eCom for Your Online Store?**
 
-Dash eCom provides you with white label eCommerce platform with a branded website, mobile apps, and tools for managing your store. The four subscription plans offered by Dash eCom will allow the companies to pick features based on their needs and budgets. It can also suit businesses exploring [Online store app development](https://dashcloud.in/dash-ecom/)  [](https://dashcloud.in/dash-ecom/)[](https://dashcloud.in/dash-ecom/)alongside a branded storefront.
+Dash eCom provides you with white label eCommerce platform with a branded website, mobile apps, and tools for managing your store. The four subscription plans offered by Dash eCom will allow the companies to pick features based on their needs and budgets. It can also suit businesses exploring [Online store app development](https://dashcloud.in/dash-ecom/) alongside a branded storefront.
 
 ### **Launch Your Branded Store Without Building from Scratch**
 

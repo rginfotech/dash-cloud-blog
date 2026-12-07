@@ -35,9 +35,17 @@
       if (tag === 'CODE') m.code = true;
       if (tag === 'S' || tag === 'DEL' || tag === 'STRIKE') m.delete = true;
       if (tag === 'A' && c.getAttribute('href') && !/^#/.test(c.getAttribute('href'))) {
-        var kids = [];
-        inline(c, m, kids);
-        if (kids.length) out.push({ type: 'link', data: { url: c.getAttribute('href') }, children: kids });
+        var kids = tidyLink(inline(c, m, []));
+        // A link with no visible text (Word often links a lone space) breaks the editor: keep only its spaces.
+        if (!plain(kids).trim()) { if (/\s/.test(plain(kids))) out.push({ text: ' ' }); return; }
+        // Spaces at the edges of a link go outside it.
+        var lead = /^\s*/.exec(kids[0].text)[0], trail = /\s*$/.exec(kids[kids.length - 1].text)[0];
+        if (lead) kids[0].text = kids[0].text.slice(lead.length);
+        if (trail) kids[kids.length - 1].text = kids[kids.length - 1].text.slice(0, -trail.length);
+        kids = kids.filter(function (n) { return n.text !== ''; });
+        if (lead) out.push({ text: ' ' });
+        out.push({ type: 'link', data: { url: c.getAttribute('href') }, children: kids });
+        if (trail) out.push({ text: ' ' });
         return;
       }
       inline(c, m, out);
@@ -71,11 +79,37 @@
         last.text += n.text;
       } else out.push(n);
     });
+    out.forEach(function (n) { if (n.text !== undefined) n.text = n.text.replace(/ {2,}/g, ' '); });
     if (out[0] && out[0].text !== undefined) out[0].text = out[0].text.replace(/^ +/, '');
     var l = out[out.length - 1];
     if (l && l.text !== undefined) l.text = l.text.replace(/ +$/, '');
     out = out.filter(function (n) { return n.text === undefined || n.text !== ''; });
-    return out.length ? out : [{ text: '' }];
+    return padInlines(out);
+  }
+
+  // Link text: plain text nodes only (no nested links), merged, no empty pieces.
+  function tidyLink(kids) {
+    var flat = [];
+    kids.forEach(function (n) { if (n.text !== undefined) flat.push(n); else flat.push.apply(flat, tidyLink(n.children || [])); });
+    var out = [];
+    unmarkEdgeSpaces(flat).forEach(function (n) {
+      var last = out[out.length - 1];
+      if (last && !!last.bold === !!n.bold && !!last.italic === !!n.italic && !!last.code === !!n.code && !!last.delete === !!n.delete) last.text += n.text;
+      else out.push(Object.assign({}, n));
+    });
+    return out.filter(function (n) { return n.text !== ''; });
+  }
+
+  // Slate needs a text node before, after and between inline links.
+  function padInlines(children) {
+    var out = [];
+    children.forEach(function (n) {
+      var last = out[out.length - 1];
+      if (n.text === undefined && (!last || last.text === undefined)) out.push({ text: '' });
+      out.push(n);
+    });
+    if (!out.length || out[out.length - 1].text === undefined) out.push({ text: '' });
+    return out;
   }
 
   function plain(children) {
