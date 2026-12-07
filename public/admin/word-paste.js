@@ -200,7 +200,14 @@
           var rows = [];
           Array.prototype.forEach.call(el.querySelectorAll('tr'), function (tr) {
             var cells = Array.prototype.map.call(tr.children, function (c) {
-              return { type: 'table-cell', children: tidy(inline(c, {}, [])) };
+              // Several paragraphs in one cell: join them with a space.
+              var parts = [];
+              Array.prototype.forEach.call(c.childNodes, function (k) {
+                var before = parts.length;
+                inline({ childNodes: [k] }, {}, parts);
+                if (parts.length > before && k.nodeType === 1 && /^(P|DIV|LI|H[1-6])$/.test(k.tagName)) parts.push({ text: ' ' });
+              });
+              return { type: 'table-cell', children: tidy(parts) };
             });
             if (cells.length) rows.push({ type: 'table-row', children: cells });
           });
