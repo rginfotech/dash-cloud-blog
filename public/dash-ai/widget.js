@@ -36,6 +36,7 @@
 @keyframes daiPulse{0%{box-shadow:0 0 0 0 rgba(10,168,100,.55)}70%{box-shadow:0 0 0 8px rgba(10,168,100,0)}to{box-shadow:0 0 0 0 rgba(10,168,100,0)}}\
 @keyframes daiTyping{0%,60%,to{transform:translateY(0);opacity:.4}30%{transform:translateY(-4px);opacity:1}}\
 .dai-panel{position:fixed;left:16px;right:16px;bottom:9.5rem;z-index:60;display:flex;flex-direction:column;max-height:70svh;overflow:hidden;border-radius:16px;border:1px solid rgba(12,26,43,.1);background:#fff;box-shadow:0 24px 70px -20px rgba(12,26,43,.35);font:14px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#0c1a2b;text-align:left}\
+.dai-panel[hidden],.dai-panel [hidden]{display:none!important}\
 .dai-panel *{box-sizing:border-box}\
 .dai-head{display:flex;align-items:center;gap:12px;padding:14px 16px;color:#fff;background:' + GRAD + '}\
 .dai-badge{display:grid;place-items:center;width:36px;height:36px;flex-shrink:0;border-radius:12px;background:rgba(255,255,255,.15)}.dai-badge svg{width:20px;height:20px}\
