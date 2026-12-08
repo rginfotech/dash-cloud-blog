@@ -5,9 +5,9 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "node scripts/sync-dash-ai.mjs && astro build",
     "preview": "astro preview",
-    "build:cf": "astro build && node scripts/cloudflare-build.mjs"
+    "build:cf": "node scripts/sync-dash-ai.mjs && astro build && node scripts/cloudflare-build.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.0",
