@@ -328,5 +328,21 @@
     list.forEach(function (m) { m.addedNodes.forEach(function (n) { if (n.nodeType === 1) { shield(n); if (n.matches && n.matches('[contenteditable="true"]')) shield(n.parentNode); } }); });
   }).observe(document.documentElement, { childList: true, subtree: true });
 
+  // When Publish is refused because a field fails its check, Decap only marks the field in red,
+  // which is often off screen. Scroll to the first such field and say what is wrong.
+  function showFieldErrors() {
+    var items = document.querySelectorAll('[class*="ControlErrorsList"] li');
+    if (!items.length) return;
+    var msgs = Array.prototype.map.call(items, function (li) { return '• ' + li.textContent.trim(); });
+    var box = items[0].closest('[class*="ControlContainer"]') || items[0];
+    box.scrollIntoView({ block: 'center' });
+    setTimeout(function () { alert('Not published. Fix these fields first (marked in red):\n\n' + msgs.join('\n')); }, 400);
+  }
+  document.addEventListener('click', function (e) {
+    var t = e.target && e.target.closest && e.target.closest('span,div,button,li');
+    var txt = t ? (t.textContent || '').trim() : '';
+    if (txt.length < 40 && /^Publish (now|and create new|and duplicate)$/.test(txt)) setTimeout(showFieldErrors, 500);
+  }, true);
+
   window.__htmlToSlate = htmlToSlate; // handy for debugging
 })();
