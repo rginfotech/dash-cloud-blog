@@ -69,8 +69,8 @@ With Flexible Subscription Plans and Managed Hosting and Platform Support, Dash 
 
 * **Website:** www.dashcloud.in/dash-ecom
 * **Email:** hello@dashcloud.in
-* **Pricing:** View Dash eCom Pricing
-* **Contact:** Get in Touch with DashCloud
+* **Pricing:** [View Dash eCom Pricing](https://dashcloud.in/dash-ecom/pricing)
+* **Contact:** [Get in Touch with DashCloud](https://dashcloud.in/dash-ecom/contact)
 * **Facebook**:- https://www.facebook.com/dashcloud.rg
 * **Instagram**:- https://www.instagram.com/_dashcloud/
 * **LinkedIn**:- https://www.linkedin.com/company/dash-cloud
