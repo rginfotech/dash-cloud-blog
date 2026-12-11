@@ -344,5 +344,83 @@
     if (txt.length < 40 && /^Publish (now|and create new|and duplicate)$/.test(txt)) setTimeout(showFieldErrors, 500);
   }, true);
 
+  // Unsaved-draft restore after a refresh. Decap keeps a copy of the open post in the browser
+  // (IndexedDB "localforage", key "backup.<collection>[.<slug>]") and should offer it back after a
+  // refresh, but 3.19 reads it too early, drops it, and a couple of seconds later overwrites it with
+  // the empty form. So: copy every saved draft as soon as the page loads, then once the editor is
+  // up put the copy back and ask Decap to load it again (the confirm is auto-accepted in index.html).
+  var savedDrafts = null;
+  function idbStore(mode, fn) {
+    return new Promise(function (resolve) {
+      var req;
+      try { req = indexedDB.open('localforage'); } catch (e) { return resolve(null); }
+      req.onerror = function () { resolve(null); };
+      req.onsuccess = function () {
+        var db = req.result;
+        if (!db.objectStoreNames.contains('keyvaluepairs')) { db.close(); return resolve(null); }
+        var tx = db.transaction('keyvaluepairs', mode);
+        var out = fn(tx.objectStore('keyvaluepairs'));
+        tx.oncomplete = function () { db.close(); resolve(out && out.result !== undefined ? out.result : out); };
+        tx.onerror = tx.onabort = function () { db.close(); resolve(null); };
+      };
+    });
+  }
+  var snapshot = idbStore('readonly', function (store) {
+    var found = {};
+    var cur = store.openCursor();
+    cur.onsuccess = function () {
+      var c = cur.result;
+      if (!c) return;
+      var v = c.value;
+      if (/^backup\./.test(String(c.key)) && v && typeof v.raw === 'string' && v.raw.trim()) found[c.key] = v;
+      c.continue();
+    };
+    return found;
+  }).then(function (found) { savedDrafts = found || {}; return savedDrafts; });
+
+  function findEditor() {
+    var root = document.getElementById('nc-root') || document.body.firstElementChild;
+    if (!root) return null;
+    var k = Object.keys(root).find(function (x) { return x.indexOf('__reactContainer') === 0; });
+    if (!k) return null;
+    var stack = [root[k]], n = 0;
+    while (stack.length && n < 30000) {
+      var f = stack.pop(); n++;
+      if (!f) continue;
+      var p = f.memoizedProps;
+      if (p && p.retrieveLocalBackup && p.collection && f.stateNode && f.stateNode.props) return f.stateNode;
+      if (f.child) stack.push(f.child);
+      if (f.sibling) stack.push(f.sibling);
+    }
+    return null;
+  }
+  // Only meaningful content counts: a draft holding just the default fields is not worth restoring.
+  function hasContent(raw) {
+    var m = /^---\n([\s\S]*?)\n---\n?([\s\S]*)$/.exec(raw);
+    if (!m) return !!raw.trim();
+    if (m[2].trim()) return true;
+    return /^(title|slug|description|seoTitle|keywords|tags|image|category):\s*\S/m.test(m[1]);
+  }
+  var restoreTried = false;
+  var started = Date.now();
+  var poll = setInterval(function () {
+    if (restoreTried || Date.now() - started > 20000) return clearInterval(poll);
+    if (!savedDrafts) return;
+    var ed = findEditor();
+    if (!ed) return;
+    restoreTried = true;
+    clearInterval(poll);
+    var props = ed.props;
+    if (props.localBackup) return; // Decap offered it itself
+    var name = props.collection.get('name');
+    var key = 'backup.' + name + (props.newEntry || !props.slug ? '' : '.' + props.slug);
+    var draft = savedDrafts[key];
+    if (!draft || !hasContent(draft.raw)) return;
+    idbStore('readwrite', function (store) { store.put(draft, key); }).then(function () {
+      var now = findEditor() || ed;
+      return now.props.retrieveLocalBackup(now.props.collection, now.props.newEntry ? undefined : now.props.slug);
+    }).catch(function (e) { console.warn('Draft restore failed', e); });
+  }, 150);
+
   window.__htmlToSlate = htmlToSlate; // handy for debugging
 })();

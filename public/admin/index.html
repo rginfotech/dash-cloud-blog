@@ -18,6 +18,15 @@
         });
       };
     }
+    // After a refresh Decap asks whether to restore the unsaved draft, and Cancel deletes it for good.
+    // Always restore it instead, so a refresh never loses work.
+    (function () {
+      var ask = window.confirm.bind(window);
+      window.confirm = function (msg) {
+        if (/local backup was recovered/i.test(String(msg))) return true;
+        return ask(msg);
+      };
+    })();
   </script>
   <script src="https://unpkg.com/decap-cms@3.19.0/dist/decap-cms.js"></script>
   <script src="word-paste.js"></script>
