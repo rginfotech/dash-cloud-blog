@@ -38,7 +38,7 @@ The [eCommerce app development cost in India](https://dashcloud.in/dash-ecom/) d
 
 These are indicative estimates, not fixed market rates. Actual costs depend on features, integrations, design and ongoing support.
 
-## **What Factors Affect eCommerce App Development Cost in India?**
+## What Factors Affect eCommerce App Development Cost in India?
 
 There are various factors which affect the overall eCommerce app development cost in India. This article explains those and will help any business to understand and plan accordingly for the cost of eCommerce app development in India.
 
@@ -47,7 +47,7 @@ There are various factors which affect the overall eCommerce app development cos
 * **Design and Customisation –** Specific interface design and branding along with bespoke shopping experiences.
 * **Maintenance and Integration –** Payment gateways, shipping, updates and 3rd party integration.
 
-## **eCommerce App Development Cost Comparison: Custom vs Freelancer vs White Label**
+## eCommerce App Development Cost Comparison: Custom vs Freelancer vs White Label
 
 The choice of which route you go down could make a big difference to your investment. Below is the cost comparison:
 
@@ -59,7 +59,7 @@ The choice of which route you go down could make a big difference to your invest
 | **Maintenance**      | Usually additional     | Usually additional      | Depends on provider             |
 | **Best for**         | Complex businesses     | Simple stores           | Startups and growing businesses |
 
-## **How to Reduce eCommerce App Development Cost in India?**
+## How to Reduce eCommerce App Development Cost in India?
 
 A business can manage its [eCommerce app development cost](https://dashcloud.in/dash-ecom/) in India by taking some practical decisions. Below are some of the ways to reduce the cost of eCommerce app development in India**.**
 
@@ -68,7 +68,7 @@ A business can manage its [eCommerce app development cost](https://dashcloud.in/
 * **Use Cross-Platform Development:** When creating custom applications consider using a cross platform framework to avoid doing the same work twice.
 * **Compare Maintenance Costs:** Check whether hosting, updates, technical support & security maintenance are included in the package.
 
-## **Why Choose Dash eCom for Affordable eCommerce App Development?**
+## Why Choose Dash eCom for Affordable eCommerce App Development?
 
 For those wanting to start an online shop but don’t want to spend money on bespoke development then [Dash eCom from DashCloud](https://dashcloud.in/dash-ecom/) is a White Label eCommerce solution.
 
@@ -84,24 +84,24 @@ Key benefits include:
 
 You can compare the available features and pricing on the [Dash eCom pricing page](https://dashcloud.in/dash-ecom/pricing?) before selecting a plan.
 
-## **Conclusion**
+## Conclusion
 
 The eCommerce app development cost in India depends on what your business needs i.e. the goals and the features. Custom development gives more flexibility but a white label solution helps the business to get started at a lesser cost. Compare the features, prices and maintenance and choose a platform which can support the growth of the business.
 
 **FAQ**
 
-###### **1. What is the Minimum Cost of Developing an eCommerce App in India?**
+###### 1. What is the Minimum Cost of Developing an eCommerce App in India?
 
 It depends on the approach taken. A freelancer based project could be around ₹30,000. White label solutions provide a subscription model avoiding the costs of full blown custom development.
 
-###### **2. Is a White-Label eCommerce App Cheaper Than Custom Development?**
+###### 2. Is a White-Label eCommerce App Cheaper Than Custom Development?
 
 Yes. White-label eCommerce solutions tend to be less expensive as the basic platform is already built therefore reducing costs and time for development.
 
-###### **3. How Long Does eCommerce App Development Take in India?**
+###### 3. How Long Does eCommerce App Development Take in India?
 
 Depending upon the complexity, custom eCommerce development can take several months. A ready-made white label solution such as Dash eCom could be up and running in 5-10 working days (dependent upon set-up).
 
-###### **4. What Additional Costs Should I Consider When Launching an eCommerce App?**
+###### 4. What Additional Costs Should I Consider When Launching an eCommerce App?
 
 Think about payment gateway charges, App store developer account, SMS notifications, marketing etc, shipping, photos and any other customisations.
