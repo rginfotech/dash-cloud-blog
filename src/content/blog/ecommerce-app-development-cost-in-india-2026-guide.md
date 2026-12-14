@@ -90,18 +90,18 @@ The eCommerce app development cost in India depends on what your business needs 
 
 **FAQ**
 
-###### **1. What is the Minimum Cost of Developing an eCommerce App in India?**
+ **1.   What is the Minimum Cost of Developing an eCommerce App in India?** 
 
 It depends on the approach taken. A freelancer based project could be around ₹30,000. White label solutions provide a subscription model avoiding the costs of full blown custom development.
 
-###### **2. Is a White-Label eCommerce App Cheaper Than Custom Development?**
+**2. Is a White-Label eCommerce App Cheaper Than Custom Development?**
 
 Yes. White-label eCommerce solutions tend to be less expensive as the basic platform is already built therefore reducing costs and time for development.
 
-###### **3. How Long Does eCommerce App Development Take in India?**
+**3. How Long Does eCommerce App Development Take in India?**
 
 Depending upon the complexity, custom eCommerce development can take several months. A ready-made white label solution such as Dash eCom could be up and running in 5-10 working days (dependent upon set-up).
 
-###### **4. What Additional Costs Should I Consider When Launching an eCommerce App?**
+**4. What Additional Costs Should I Consider When Launching an eCommerce App?**
 
 Think about payment gateway charges, App store developer account, SMS notifications, marketing etc, shipping, photos and any other customisations.
