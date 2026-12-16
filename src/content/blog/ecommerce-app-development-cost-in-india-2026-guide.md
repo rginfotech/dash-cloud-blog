@@ -61,7 +61,9 @@ The choice of which route you go down could make a big difference to your invest
 
 ## How to Reduce eCommerce App Development Cost in India?
 
-A business can manage its [eCommerce app development cost](https://dashcloud.in/dash-ecom/) in India by taking some practical decisions. Below are some of the ways to reduce the cost of eCommerce app development in India**.**
+A business can manage its [eCommerce app development cost](https://dashcloud.in/dash-ecom/) in India by taking some practical decisions. Below are some of the ways to reduce the cost of eCommerce app development cost in India.
+
+
 
 * **Choose Essential Features First:** Start off with basic functionality (product listing, cart, checkout and order management). Add more advanced features as your business grows.
 * **Consider White-Label Solutions:** Don’t incur the cost of building an entire platform from scratch.
