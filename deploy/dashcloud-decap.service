@@ -8,6 +8,8 @@ User=dcblog
 Environment=HOME=/opt/dashcloud-blog
 Environment=PORT=8081
 Environment=BIND_HOST=127.0.0.1
+# Newer decap-server refuses browser requests from any other origin. Set to the admin address.
+Environment=ORIGIN=http://64.227.168.198:8095
 Environment=CMS_NODE_ENV=development
 ExecStart=/usr/bin/node /opt/dashcloud-blog/decap/node_modules/decap-server/dist/index.js
 WorkingDirectory=/opt/dashcloud-blog/repo

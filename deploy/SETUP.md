@@ -55,7 +55,9 @@ Cloudflare builds and deploys the live blog at dashcloud.in/blog.
 9. The publisher makes the first build into `/opt/dashcloud-blog/current` within a few
    seconds. Then open `http://<server-ip>:8095/blog/admin/`.
 
-If the server IP changes, nothing in the repo needs editing: the admin uses relative URLs.
+If the server IP or address changes, update `ORIGIN` in `dashcloud-decap.service` to the new
+admin origin (for example `http://1.2.3.4:8095`). Otherwise the admin opens but shows no posts,
+because the backend answers every request with 403 "Origin ... is not allowed".
 
 ## Current server
 
