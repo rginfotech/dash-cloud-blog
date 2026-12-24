@@ -11,8 +11,7 @@ keywords:
   - "Online Clothing Store App "
   - eCommerce App for Boutiques
 tags:
-  - Fashion eCommerce App
-  - "Online Clothing Store App "
+  - " White Label eCommerce App"
   - eCommerce App
 cover: images/posts/white-label-fashion-app-benefits.webp
 coverAlt: White Label Fashion eCommerce App
