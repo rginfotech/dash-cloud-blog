@@ -16,23 +16,27 @@ Cloudflare builds and deploys the live blog at dashcloud.in/blog.
    useradd -r -m -d /opt/dashcloud-blog -s /bin/bash dcblog
    mkdir -p /opt/dashcloud-blog/{builds,logs}
    ```
-2. Node 22 into `/opt/dashcloud-blog/node` (official tarball from nodejs.org, extracted there).
+2. Node 22 or newer at `/usr/bin/node` (the services use that path).
 3. GitHub access for pushes: create an SSH key for `dcblog`
    (`runuser -u dcblog -- ssh-keygen -t ed25519 -N "" -f /opt/dashcloud-blog/.ssh/id_ed25519`)
    and add the public key as a **deploy key with write access** on `rginfotech/dash-cloud-blog`.
 4. Clone and install
    ```bash
    runuser -u dcblog -- env HOME=/opt/dashcloud-blog git clone git@github.com:rginfotech/dash-cloud-blog.git /opt/dashcloud-blog/repo
-   cd /opt/dashcloud-blog/repo && runuser -u dcblog -- env HOME=/opt/dashcloud-blog PATH=/opt/dashcloud-blog/node/bin:$PATH npm ci
+   cd /opt/dashcloud-blog/repo && runuser -u dcblog -- env HOME=/opt/dashcloud-blog npm ci
    runuser -u dcblog -- env HOME=/opt/dashcloud-blog git config user.name "DashCloud Admin"
    runuser -u dcblog -- env HOME=/opt/dashcloud-blog git config user.email blog-admin@dashcloud.in
+   # The admin backend is not a dependency of the site, so it lives in its own folder:
+   mkdir -p /opt/dashcloud-blog/decap && chown dcblog:dcblog /opt/dashcloud-blog/decap
+   cd /opt/dashcloud-blog/decap && runuser -u dcblog -- env HOME=/opt/dashcloud-blog sh -c "npm init -y && npm install decap-server"
    ```
 5. Admin password (basic auth, user `seo`)
    ```bash
    PW=$(openssl rand -base64 18 | tr -d "/+=" | cut -c1-20)
    printf "seo:%s\n" "$(openssl passwd -apr1 "$PW")" > /etc/nginx/dashcloud-blog.htpasswd
    chmod 640 /etc/nginx/dashcloud-blog.htpasswd; chgrp nginx /etc/nginx/dashcloud-blog.htpasswd
-   echo "$PW"   # give this to the team; it is not stored anywhere else
+   printf "username: seo\npassword: %s\n" "$PW" > /opt/dashcloud-blog/ADMIN-CREDENTIALS.txt
+   chmod 600 /opt/dashcloud-blog/ADMIN-CREDENTIALS.txt   # root only; the team reads it from here
    ```
 6. Services and nginx
    ```bash
@@ -52,3 +56,11 @@ Cloudflare builds and deploys the live blog at dashcloud.in/blog.
    seconds. Then open `http://<server-ip>:8095/blog/admin/`.
 
 If the server IP changes, nothing in the repo needs editing: the admin uses relative URLs.
+
+## Current server
+
+Since 24 Dec 2026 the admin runs on `crm-prod` (64.227.168.198), a shared server with other
+sites, at `http://64.227.168.198:8095/blog/admin/`. The publisher is capped at 1 GB of memory
+and runs at low priority so builds don't slow the other sites. The old server
+(142.93.212.124) stopped answering on SSH and port 8095; do not run both at once, or the two
+publishers will push conflicting commits.
