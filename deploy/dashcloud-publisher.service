@@ -1,0 +1,18 @@
+# /etc/systemd/system/dashcloud-publisher.service
+[Unit]
+Description=DashCloud blog publisher (build, swap, git commit and push)
+After=network.target
+
+[Service]
+User=dcblog
+Environment=HOME=/opt/dashcloud-blog
+Environment=PATH=/opt/dashcloud-blog/node/bin:/usr/bin:/bin
+# Main site used for the header/footer on the staging preview.
+Environment=PUBLIC_MAIN_SITE=https://dashcloud.in
+ExecStart=/opt/dashcloud-blog/node/bin/node /opt/dashcloud-blog/repo/scripts/publisher.mjs
+WorkingDirectory=/opt/dashcloud-blog/repo
+Restart=always
+MemoryMax=2G
+
+[Install]
+WantedBy=multi-user.target

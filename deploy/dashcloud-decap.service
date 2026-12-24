@@ -1,0 +1,19 @@
+# /etc/systemd/system/dashcloud-decap.service
+[Unit]
+Description=DashCloud blog admin backend (Decap proxy, localhost only)
+After=network.target
+
+[Service]
+User=dcblog
+Environment=HOME=/opt/dashcloud-blog
+Environment=PATH=/opt/dashcloud-blog/node/bin:/usr/bin:/bin
+Environment=PORT=8081
+Environment=BIND_HOST=127.0.0.1
+Environment=CMS_NODE_ENV=development
+ExecStart=/opt/dashcloud-blog/node/bin/node /opt/dashcloud-blog/repo/node_modules/decap-server/dist/index.js
+WorkingDirectory=/opt/dashcloud-blog/repo
+Restart=always
+MemoryMax=300M
+
+[Install]
+WantedBy=multi-user.target
