@@ -64,7 +64,7 @@ White label fashion eCommerce app enables brands to start their own custom brand
 * **Ready-Made Retail Tools:** White-label solutions typically feature ready-to-use modules that are indispensable for clothes retailing like size charts, swatches by colours/variants, lookbooks in high quality, and wishlists.
 * **Seamless Integrations:** Almost all solutions provide ready-made integration with your existing eCommerce system (Shopify, WooCommerce, Magento, etc.), thus connecting your inventory, orders, and other customer information automatically.
 * **Example:** An online clothes store that sells kurtis, jeans, and dresses may sort out its product catalogue according to size, colour, category, and price. A customer can pick his/her preferred size and colour before ordering.
-* This makes **Online Clothing Store App** easier to use because it helps customers search for products, find the size that they want, and choose the colors.
+* This makes Online Clothing Store App easier to use because it helps customers search for products, find the size that they want, and choose the colors.
 
 **5. Higher Retention via Push Notifications**
 
