@@ -49,8 +49,6 @@ With a D2C eCommerce platform, businesses can:
 | Brand controls pricing.              | Subject to marketplace policies.              |
 | The brand manages its own marketing. | Marketing depends on marketplace options.     |
 
-
-
 ## Why Are Indian Brands Investing in D2C eCommerce Platforms?
 
 Indian Brands are investing in **[low-cost D2C eCommerce platform](https://dashcloud.in/dash-ecom/d2c-ecommerce-platform)** to own the relationship with their customer, avoid margin erosion due to Marketplace Fees and be able to go National without having to rely on Retailers. In a world where Ad costs and competition is increasing, the Brand needs an online home (their own land versus rented land).
@@ -156,17 +154,15 @@ They can then utilise the app ecosystem to extend the functionality of their sto
 
 There are several White Label D2C eCommerce Platforms in India which provide websites and apps at various price points and with different features. Compare them to find the right fit for your Brand and Business.
 
-| **Provider**   | **Website** | **Android app**  | **iOS app**      | **Pricing model**     | **Key focus**        |
-| -------------- | ----------- | ---------------- | ---------------- | --------------------- | -------------------- |
-| **ShopDeck**   | Yes         | Verify           | Verify           | Performance-based     | D2C growth           |
-| **Shoopy**     | Yes         | Yes              | Yes              | Subscription          | Branded commerce     |
-| **HOD Media**  | Yes         | Verify           | Verify           | Subscription/reseller | Store creation       |
-| **Dash eCom**  | Yes         | Yes              | Yes              | Subscription          | White-label commerce |
-| **Shopaccino** | Yes         | Verify           | Verify           | Subscription          | Store management     |
-| **Dukaan**     | Yes         | Verify           | Verify           | Plan-based            | Online selling       |
-| **Shopify**    | Yes         | Via integrations | Via integrations | Subscription          | Hosted commerce      |
-
-
+| **Provider**   | **Website** | **Android app**  | **iOS app**      | **Pricing model**     | **Key focus**    |
+| -------------- | ----------- | ---------------- | ---------------- | --------------------- | ---------------- |
+| **Dash eCom**  | Yes         | Yes              | Yes              | Subscription          | Store creation   |
+| **Shoopy**     | Yes         | Yes              | Yes              | Subscription          | Branded commerce |
+| **HOD Media**  | Yes         | Verify           | Verify           | Subscription/reseller | Store creation   |
+| **ShopDesk**   | Yes         | Verify           | Verify           | Performance - based   | D2C growth       |
+| **Shopaccino** | Yes         | Verify           | Verify           | Subscription          | Store management |
+| **Dukaan**     | Yes         | Verify           | Verify           | Plan-based            | Online selling   |
+| **Shopify**    | Yes         | Via integrations | Via integrations | Subscription          | Hosted commerce  |
 
 ## Custom vs Ready-Made D2C eCommerce Platform: Which Is Better?
 
@@ -180,8 +176,6 @@ The choice of whether to use custom development or a ready made D2C eCommerce pl
 | **Maintenance**         | Business or developer managed | Usually platform managed         |
 | **Scalability**         | Depends on architecture       | Depends on platform capabilities |
 | **Technical expertise** | Often required                | Usually less required            |
-
-
 
 ## How Much Does D2C eCommerce Platform Development Cost in India?
 
