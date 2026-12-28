@@ -29,7 +29,7 @@ With this growth, choosing the right platform becomes a critical business decisi
 
 ## What Is a D2C eCommerce Platform and How Does It Work?
 
-A D2C eCommerce platform is an online selling solution which enables brands and manufacturers to sell their products directly to consumers via their own website and app rather than using third party marketplaces and retailers. It helps companies manage their product catalogue, orders, payments, stock and customer details all from one place.
+A [D2C eCommerce platform](https://dashcloud.in/dash-ecom/d2c-ecommerce-platform) is an online selling solution which enables brands and manufacturers to sell their products directly to consumers via their own website and app rather than using third party marketplaces and retailers. It helps companies manage their product catalogue, orders, payments, stock and customer details all from one place.
 
 With a D2C eCommerce platform, businesses can:
 
@@ -96,7 +96,7 @@ The choice of D2C eCommerce platform depends on the level of control you want ov
 
 Best suited to businesses wanting a ready made, branded website and shopping app
 
-Dash eCom is the best [D2C eCommerce platform](https://dashcloud.in/dash-ecom/d2c-ecommerce-platform) that enables a business to have their own eCommerce website, Android app and iOS app launched under their brand. This is suitable for B2B, B2C and D2C businesses who wish to manage all their online sales via one platform.
+Dash eCom is the [Best D2C eCommerce platform](https://dashcloud.in/dash-ecom/d2c-ecommerce-platform) that enables a business to have their own eCommerce website, Android app and iOS app launched under their brand. This is suitable for B2B, B2C and D2C businesses who wish to manage all their online sales via one platform.
 
 The business can customize their shop with their logo’s, colours, domains and other branding items. The admin section has the ability to manage the product catalogue, stock, orders, customers, payment and delivery. DashCloud will handle the setting up of the shop, hosting and publishing of the app for those businesses who do not want to build from scratch.
 
