@@ -61,7 +61,7 @@ Below is a list of five different software companies which you can consider in o
 
 **1.** **[Dash eCom by DashCloud](https://dashcloud.in/dash-ecom/?)** **– Best for Ready-to-Launch B2B Wholesale Ordering Apps**
 
-**Company overview**: DasheCom is one of the [best B2B wholesale App Development Company](https://dashcloud.in/dash-ecom/b2b-wholesaler-app-development) in the market which assists wholesalers, distributors and manufacturers in building their own branded B2B ordering websites & apps. In contrast to the traditional custom app development company, it offers you a pre-built platform which DashCloud configures and hosts for you.
+**Company overview**: Dash eCom is one of the [best B2B wholesale App Development Company](https://dashcloud.in/dash-ecom/b2b-wholesaler-app-development) in the market which assists wholesalers, distributors and manufacturers in building their own branded B2B ordering websites & apps. In contrast to the traditional custom app development company, it offers you a pre-built platform which DashCloud configures and hosts for you.
 
 **Headquarters**: Jaipur, Rajasthan, India.
 
