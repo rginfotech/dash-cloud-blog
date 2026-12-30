@@ -29,7 +29,7 @@ As per Mordor Intelligence, the Indian eCommerce market is expected to reach  US
 
 This blog will take you through the pros and cons of choosing a ready-made platform against an [eCommerce app development company](https://dashcloud.in/dash-ecom/) so that you can make the right choice.
 
-##  What Is an eCommerce App Development Company?
+## What Is an eCommerce App Development Company?
 
 An eCommerce app development company is a type of software company which designs, develops, integrates and supports mobile and web based shopping apps allowing companies to sell their products or services to consumers.
 
@@ -108,8 +108,6 @@ The difference between custom eCommerce development and a ready-made platform is
 | **Technical expertise** | Usually requires technical support    | Generally requires less technical expertise  |
 | **Ownership**           | Depends on the contract and IP terms  | Depends on licensing and subscription terms  |
 | **Integrations**        | Can be developed as required          | Depends on supported integrations and APIs   |
-
-
 
 ## eCommerce App Development Cost in India: Custom vs Ready-Made
 
