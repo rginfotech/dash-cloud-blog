@@ -37,7 +37,7 @@ An eCommerce app development company is a type of software company which designs
 
 The [eCommerce app development company in India](https://dashcloud.in/dash-ecom/) will manage the entire process from architecture through to after launch scaling thus saving the brand money on re-platforming and reducing cart abandonment. Below are some of the services that an eCommerce app development company offers:
 
-* **Strategy & UI/UX Design -** Commerce Models (B2B, D2C, Marketplaces) and thumb friendly checkout designs for better conversion
+* **Strategy & UI/UX Design -** Commerce Models (B2B, D2C, Marketplaces) and thumb friendly checkout designs for better conversion.
 * **App & Headless Engineering -** Cross platform (flutter, react-native) and native (swift, kotlin) builds and PWAs. The cross-platform approach can reduce costs up to 40% for most brands.
 * **Backend & ERP Integration -** Linking shopify plus, magento, woocommerce to ERPs, CRMs and WMS (warehouse management system) to avoid overselling when there is a spike in traffic.
 * **Payments & Compliance -** Local gateways (UPI, stripe), BNPL, auto-tax and PCI-DSS/GDPR for a seamless one click checkout.
